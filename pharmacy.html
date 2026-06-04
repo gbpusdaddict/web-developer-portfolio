@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NwaPaul Medical Pharmacy</title>
+
+<link rel="stylesheet" href="pharmacy.css">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<script>
+function toggleMenu(){
+document.querySelector("nav").classList.toggle("active");
+}
+</script>
+
+<body>
+    <div class="menu-icon" onclick="toggleMenu()">
+<i class="ri-menu-line"></i>
+</div>
+
+<header class="navbar">
+<h2 class="logo">NwaPaul Medical Pharmacy</h2>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+
+<a href="#" class="cart">
+<i class="ri-shopping-cart-2-fill"></i>
+</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+<div class="hero-content">
+<h1>Your Trusted Healthcare Partner</h1>
+<p>Quality medicines, healthcare products, and expert support delivered to your doorstep.</p>
+<a href="#products" class="btn">Shop Now</a>
+</div>
+
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=900">
+</div>
+
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+<h2>Our Services</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+<i class="ri-capsule-fill"></i>
+<h3>Prescription Medicines</h3>
+<p>Trusted medications from certified suppliers.</p>
+</div>
+
+<div class="service-card">
+<i class="ri-heart-pulse-fill"></i>
+<h3>Health Consultation</h3>
+<p>Professional healthcare guidance and support.</p>
+</div>
+
+<div class="service-card">
+<i class="ri-truck-fill"></i>
+<h3>Fast Delivery</h3>
+<p>Quick and reliable delivery to your location.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+<h2>Featured Products</h2>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600">
+<h3>Paracetamol</h3>
+<p>Pain & fever relief</p>
+<h4>₦2,500</h4>
+<a href="https://wa.me/2349133070280" class="btn">Add to Cart</a>
+</div>
+
+<div class="receptionist">
+    <img src="nwapaul.PNG">image>
+</div>
+
+</section>
+
+<!-- STATS -->
+<section class="stats">
+<div class="stat-box"><h2>5000+</h2><p>Happy Customers</p></div>
+<div class="stat-box"><h2>100+</h2><p>Products</p></div>
+<div class="stat-box"><h2>24/7</h2><p>Support</p></div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us">
+<h2>Why Choose Us</h2>
+
+<div class="why-grid">
+<div><h3>Licensed Pharmacists</h3><p>Trusted professionals</p></div>
+<div><h3>Quality Products</h3><p>Safe and certified drugs</p></div>
+<div><h3>Fast Delivery</h3><p>Doorstep delivery</p></div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+<h2>What Customers Say</h2>
+
+<div class="testimonial-grid">
+
+<div class="testimonial-card">
+<p>"Fast delivery and good service."</p>
+<h4>- John D.</h4>
+</div>
+
+<div class="testimonial-card">
+<p>"Very reliable pharmacy."</p>
+<h4>- Sarah K.</h4>
+</div>
+
+<div class="testimonial-card">
+<p>"Highly recommended."</p>
+<h4>- Michael A.</h4>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+
+<p>
+Email:
+<a href="mailto:experttrad35@gmail.com">
+experttrad35@gmail.com
+</a>
+</p>
+<p>
+Phone:
+<a href="tel:+2349133070280">
++2349133070280
+</a>
+</p>
+
+<a href="https://wa.me/2349133070280" class="btn">Order on WhatsApp</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<h3>NwaPaul Medical Pharmacy</h3>
+<p>Quality healthcare solutions</p>
+
+<div class="socials">
+<a href="#"><i class="ri-facebook-fill"></i></a>
+<a href="#"><i class="ri-instagram-fill"></i></a>
+<a href="#"><i class="ri-twitter-x-fill"></i></a>
+<a href="https://wa.me/2349133070280"><i class="ri-whatsapp-fill"></i></a>
+</div>
+
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/2349133070280" class="whatsapp">
+<i class="ri-whatsapp-fill"></i>
+</a>
+<script>
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+sections.forEach(sec => {
+const top = sec.getBoundingClientRect().top;
+if(top < window.innerHeight - 100){
+sec.classList.add("show");
+}
+});
+});
+</script>
+
+</body>
+</html>
